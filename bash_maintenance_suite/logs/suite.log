@@ -1,0 +1,120 @@
+[2025-11-08 14:59:12] Starting backup: ubuntu_backup_2025-11-08_14-59-12.tar.gz
+[2025-11-08 14:59:12] ERROR: BACKUP_SOURCE /home/root/testdata not found
+[2025-11-08 15:00:30] Starting backup: ubuntu_backup_2025-11-08_15-00-30.tar.gz
+[2025-11-08 15:00:30] Backup created: /root/bash_maintenance_suite/backups/ubuntu_backup_2025-11-08_15-00-30.tar.gz
+[2025-11-08 15:00:30] Backup finished
+[2025-11-08 15:07:23] Starting backup: ubuntu_backup_2025-11-08_15-07-23.tar.gz
+[2025-11-08 15:07:23] ERROR: BACKUP_SOURCE /home/riya/testdata not found
+[2025-11-08 15:08:43] Starting backup: ubuntu_backup_2025-11-08_15-08-43.tar.gz
+[2025-11-08 15:08:43] Backup created: /home/riya/bash_maintenance_suite/backups/ubuntu_backup_2025-11-08_15-08-43.tar.gz
+[2025-11-08 15:08:43] Backup finished
+[2025-11-08 15:09:22] Starting backup: ubuntu_backup_2025-11-08_15-09-22.tar.gz
+[2025-11-08 15:09:22] Backup created: /home/riya/bash_maintenance_suite/backups/ubuntu_backup_2025-11-08_15-09-22.tar.gz
+[2025-11-08 15:09:22] Backup finished
+[2025-11-08 15:19:24] Starting log monitor
+[2025-11-08 15:19:24] No issues found
+[2025-11-08 15:19:24] Starting update & cleanup
+[2025-11-08 15:19:24] Detected apt package manager
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Get:1 https://brave-browser-apt-release.s3.brave.com stable InRelease [7,546 B]
+Get:2 https://apt.releases.hashicorp.com noble InRelease [12.9 kB]
+Get:3 https://brave-browser-apt-release.s3.brave.com stable/main arm64 Packages [25.0 kB]
+Get:4 https://apt.releases.hashicorp.com noble/main amd64 Packages [208 kB]
+Get:5 https://brave-browser-apt-release.s3.brave.com stable/main amd64 Packages [25.1 kB]
+Hit:6 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:7 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:9 https://download.docker.com/linux/ubuntu noble InRelease [48.5 kB]
+Get:10 https://download.docker.com/linux/ubuntu noble/stable amd64 Packages [35.1 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:12 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,305 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,585 kB]
+Get:14 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [215 kB]
+Get:15 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [21.5 kB]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [9,336 B]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,135 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main Translation-en [299 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [175 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main Icons (48x48) [36.0 kB]
+Get:21 http://archive.ubuntu.com/ubuntu noble-updates/main Icons (64x64) [51.0 kB]
+Get:22 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [15.7 kB]
+Get:23 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,244 kB]
+Get:24 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [485 kB]
+Get:25 http://archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [509 kB]
+Get:26 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+Get:27 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 c-n-f Metadata [516 B]
+Get:28 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1,498 kB]
+Get:29 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Components [212 B]
+Get:30 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 c-n-f Metadata [500 B]
+Get:31 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [906 kB]
+Get:32 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [203 kB]
+Get:33 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [52.3 kB]
+Get:34 http://security.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [19.4 kB]
+Get:35 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [27.4 kB]
+Get:36 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [5,708 B]
+Get:37 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+Get:38 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 c-n-f Metadata [384 B]
+Get:39 http://archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [303 kB]
+Get:40 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [378 kB]
+Get:41 http://archive.ubuntu.com/ubuntu noble-updates/universe Icons (48x48) [232 kB]
+Get:42 http://archive.ubuntu.com/ubuntu noble-updates/universe Icons (64x64) [363 kB]
+Get:43 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [31.4 kB]
+Get:44 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [30.3 kB]
+Get:45 http://archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [5,564 B]
+Get:46 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:47 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 c-n-f Metadata [484 B]
+Get:48 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [40.4 kB]
+Get:49 http://archive.ubuntu.com/ubuntu noble-backports/main Translation-en [9,208 B]
+Get:50 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [7,148 B]
+Get:51 http://archive.ubuntu.com/ubuntu noble-backports/main Icons (48x48) [9,530 B]
+Get:52 http://archive.ubuntu.com/ubuntu noble-backports/main Icons (64x64) [11.2 kB]
+Get:53 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 c-n-f Metadata [368 B]
+Get:54 http://archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [216 B]
+Get:55 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [28.9 kB]
+Get:56 http://archive.ubuntu.com/ubuntu noble-backports/universe Translation-en [17.5 kB]
+Get:57 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [11.0 kB]
+Get:58 http://archive.ubuntu.com/ubuntu noble-backports/universe Icons (48x48) [24.3 kB]
+Get:59 http://archive.ubuntu.com/ubuntu noble-backports/universe Icons (64x64) [33.4 kB]
+Get:60 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 c-n-f Metadata [1,444 B]
+Get:61 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+Fetched 14.1 MB in 18s (765 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+204 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+0 upgraded, 0 newly installed, 0 to remove and 204 not upgraded.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Del qemu-system-data 1:8.2.2+ds-0ubuntu1.8 [1,794 kB]
+Del libpoppler134 24.02.0-1ubuntu9.5 [1,114 kB]
+Del linux-image-generic-hwe-24.04 6.14.0-27.27~24.04.1 [2,506 B]
+Del qemu-block-extra 1:8.2.2+ds-0ubuntu1.8 [111 kB]
+Del qemu-system-modules-spice 1:8.2.2+ds-0ubuntu1.8 [70.2 kB]
+Del qemu-utils 1:8.2.2+ds-0ubuntu1.8 [2,220 kB]
+Del linux-libc-dev 6.8.0-71.71 [1,897 kB]
+Del libpoppler-cpp0t64 24.02.0-1ubuntu9.5 [41.3 kB]
+Del libpoppler-glib8t64 24.02.0-1ubuntu9.5 [156 kB]
+Del qemu-system-gui 1:8.2.2+ds-0ubuntu1.8 [314 kB]
+Del linux-generic-hwe-24.04 6.14.0-27.27~24.04.1 [1,732 B]
+Del libsqlite3-0 3.45.1-1ubuntu2.4 [701 kB]
+Del qemu-system-modules-opengl 1:8.2.2+ds-0ubuntu1.8 [184 kB]
+Del qemu-system-common 1:8.2.2+ds-0ubuntu1.8 [1,253 kB]
+Del linux-headers-generic-hwe-24.04 6.14.0-27.27~24.04.1 [2,336 B]
+Del poppler-utils 24.02.0-1ubuntu9.5 [212 kB]
+Del qemu-system-x86 1:8.2.2+ds-0ubuntu1.8 [11.2 MB]
+[2025-11-08 15:19:52] Update & cleanup finished
+[2025-11-08 15:21:53] Starting backup: ubuntu_backup_2025-11-08_15-21-53.tar.gz
+[2025-11-08 15:21:53] Backup created: /home/riya/bash_maintenance_suite/backups/ubuntu_backup_2025-11-08_15-21-53.tar.gz
+[2025-11-08 15:21:53] Backup finished
